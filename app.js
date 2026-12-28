@@ -18,7 +18,7 @@ const barIcon = G('<path d="M5 15V7h8M35 7h8v8M43 33v8h-8M13 41H5v-8M13 15v18M19
 let db, me, store, cat = [], map = new Map(), upd = '', open = [], unwatch, page = { p: 'home' }, hist = [], q = '', step = 0, note = '', busy = 0;
 const mem = { get: k => { try { return localStorage.getItem('storder.' + k); } catch (e) { return null; } }, set: (k, v) => { try { localStorage.setItem('storder.' + k, v); } catch (e) {} } };
 let tt; const toast = (m, bad) => { const t = $('#toast'); t.textContent = m; t.className = 'on' + (bad ? ' bad' : ''); clearTimeout(tt); tt = setTimeout(() => t.className = '', bad ? 5000 : 2800); };
-const paint = s => { const r = document.documentElement.style, c = s || { color: '#0077c8', color2: '#d1301c' }; r.setProperty('--store', c.color); r.setProperty('--store2', c.color2 || c.color); };
+const paint = s => { const r = document.documentElement.style, c = s || { color: '#0082cc', color2: '#d1301c' }; r.setProperty('--store', c.color); r.setProperty('--store2', c.color2 || c.color); };
 
 /* ---------- sign in ---------- */
 function login(msg = '') {
