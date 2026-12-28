@@ -3,7 +3,7 @@
 export default {
   firebase: null,
   stores: {
-    76: { name: 'Fiesta', color: '#c4301c', color2: '#0b4fa8' },
+    76: { name: 'Fiesta', color: '#0077c8', color2: '#d1301c' },
     73: { name: 'NYS FoodMart', color: '#0b4fa8' },
     74: { name: 'Minute Stop', color: '#c4301c' },
     75: { name: 'Right Choice', color: '#0f7549' }
