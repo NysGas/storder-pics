@@ -6,6 +6,6 @@ export default {
     76: { name: 'Fiesta', color: '#0082cc', color2: '#d1301c' },
     73: { name: 'NYS FoodMart', color: '#005bab' },
     74: { name: 'Minute Stop', color: '#c4301c' },
-    75: { name: 'Right Choice', color: '#007a78' }
+    75: { name: 'Right Choice', color: '#00806f', color2: '#00689d', mix: true }
   }
 };
